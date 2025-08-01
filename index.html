@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilosa Semijóias - Semijóias de Luxo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>Estilosa Semijóias</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#produtos" class="nav-link">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sobre" class="nav-link">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contato" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="nav-icons">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section com Slider -->
+    <section id="home" class="hero">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <div class="slide-bg" style="background-image: url('assets/images/jwfJHuFfzFHc.jpg')"></div>
+                    <div class="slide-content">
+                        <h2 class="slide-title">Elegância que Brilha</h2>
+                        <p class="slide-subtitle">Descubra nossa coleção exclusiva de semijoias folheadas a ouro</p>
+                        <button class="cta-button">Ver Coleção</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-bg" style="background-image: url('assets/images/xf4pqosgfWgp.png')"></div>
+                    <div class="slide-content">
+                        <h2 class="slide-title">Ofertas Especiais</h2>
+                        <p class="slide-subtitle">Até 30% de desconto em peças selecionadas</p>
+                        <button class="cta-button">Aproveitar Oferta</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-bg" style="background-image: url('assets/images/22ADpGkduFMp.jpg')"></div>
+                    <div class="slide-content">
+                        <h2 class="slide-title">Qualidade Garantida</h2>
+                        <p class="slide-subtitle">Folheados a ouro com garantia de durabilidade</p>
+                        <button class="cta-button">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Navegação do Slider -->
+            <div class="slider-nav">
+                <button class="slider-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <!-- Indicadores -->
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos em Destaque -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h2 class="section-title">Produtos</h2>
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/codão1.jpg" alt="Conjunto Dourado">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Conjunto Gota</h3>
+                        <p class="produto-preco">R$ 172,00</p>
+                    </div>
+                </div>
+                
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/cordão2.jpg" alt="Colar Delicado">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Conjunto Pingo de Luz</h3>
+                        <p class="produto-preco">R$ 164,00</p>
+                    </div>
+                </div>
+                
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/brinco1.jpg" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Brinco Folha fina</h3>
+                        <p class="produto-preco">R$ 58,00</p>
+                    </div>
+                </div>
+                
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/brinco2.jpg" alt="Anéis Variados">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Brinco Flor</h3>
+                        <p class="produto-preco">R$ 52,00</p>
+                    </div>
+                </div>
+
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/brinco3.jpg" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Brinco Folha</h3>
+                        <p class="produto-preco">R$ 52,00</p>
+                    </div>
+                </div>
+
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/brinco4.jpg" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Brinco Estrela</h3>
+                        <p class="produto-preco">R$ 40,00</p>
+                    </div>
+                </div>
+
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/anel1.png" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Anel 1</h3>
+                        <p class="produto-preco">R$ 56,00</p>
+                    </div>
+                </div>
+
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/anel2.png" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Anel 2</h3>
+                        <p class="produto-preco">R$ 50,00</p>
+                    </div>
+                </div>
+
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/anel3.jpg" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Anel 3</h3>
+                        <p class="produto-preco">R$ 56,00</p>
+                    </div>
+                </div>
+
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="images/bracelete.jpg" alt="Kit Coleção">
+                        <div class="produto-overlay">
+                            <button class="produto-btn">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Bacelete</h3>
+                        <p class="produto-preco">R$ 188,00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Marca -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2 class="section-title">Sobre Nossa Marca</h2>
+                    <p>Na Estilosa Semijóias, acreditamos que cada mulher merece brilhar. Nossas semijóias são cuidadosamente selecionadas e folheadas a ouro, oferecendo a beleza e sofisticação das jóias tradicionais com a acessibilidade que você procura.</p>
+                    <p>Novo no mercado, mas com alta responsabilidade e respeito com nossos que escolhem nossa marca pela qualidade, durabilidade e design exclusivo de nossas peças.</p>
+                    <div class="sobre-features">
+                        <div class="feature">
+                            <i class="fas fa-gem"></i>
+                            <h4>Qualidade Premium</h4>
+                            <p>Folheados a ouro 18k com garantia</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <h4>Entrega Rápida</h4>
+                            <p>À combinar</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>Atendimento Especial</h4>
+                            <p>Suporte personalizado para você</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="images/QTfZLzp9Cpku.jpg" alt="Catálogo de produtos">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos">
+        <div class="container">
+            <h2 class="section-title">O que Nossas Clientes Dizem</h2>
+            <div class="depoimentos-slider">
+                <div class="depoimento active">
+                    <div class="depoimento-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Produtos de excelente qualidade! Já comprei várias peças e todas mantêm o brilho por muito tempo. Recomendo!"</p>
+                        <h4>Sheila Maria</h4>
+                        <span>Cliente desde 2025</span>
+                    </div>
+                </div>
+                <div class="depoimento">
+                    <div class="depoimento-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Atendimento excepcional e produtos lindos! Sempre recebo elogios quando uso as semijoias da Estilosa Semijóias."</p>
+                        <h4>Natália Silva</h4>
+                        <span>Cliente desde 2025</span>
+                    </div>
+                </div>
+                <div class="depoimento">
+                    <div class="depoimento-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Preços justos e qualidade incrível. Já indiquei para todas as minhas amigas!"</p>
+                        <h4>Wanessa Keliam</h4>
+                        <span>Cliente desde 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Estilosa Semijóias</h3>
+                    <p>Sua loja de semijoias de confiança</p>
+                    <div class="social-links">
+                        <a href="https://api.whatsapp.com/send/?phone=5593992423917" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Atendimento</h4>
+                    <p><i class="fas fa-phone"></i> (93) 99242-3917 </p>
+                    <p><i class="fas fa-envelope"></i> rs3029611@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> Seg-Sex: 9h às 18h</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba nossas ofertas exclusivas</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Seu e-mail">
+                        <button>Inscrever</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Estilosa Semijóias. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
